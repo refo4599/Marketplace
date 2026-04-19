@@ -1,0 +1,135 @@
+## ==========================================
+## .gitignore - Marketplace Project
+## ASP.NET Core + Angular + SQL Server
+## ==========================================
+
+
+# ============ Build Outputs ============
+bin/
+obj/
+out/
+build/
+dist/
+publish/
+
+
+# ============ Visual Studio ============
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+.vscode/
+*.ncrunchproject
+*.ncrunchsolution
+*.DotSettings.user
+_ReSharper*/
+*.resharper
+[Tt]humbs.db
+[Dd]esktop.ini
+
+
+# ============ NuGet ============
+packages/
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+NuGetFallbackFolder/
+.nuget/
+
+
+# ============ ASP.NET Core ============
+appsettings.Development.json
+appsettings.Production.json
+appsettings.Staging.json
+*.pfx
+*.p12
+launchSettings.json
+
+
+# ============ Entity Framework ============
+# لا تحذف مجلد Migrations نفسه
+# بس استثني ال snapshot لو مش عايزه يترفع
+# *.cs filter للـ migrations موجود في الـ tracking
+
+
+# ============ Angular ============
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.angular/
+.sass-cache/
+connect.lock
+coverage/
+libpeerconnection.log
+testem.log
+typings/
+e2e/*.js
+e2e/*.map
+*.ngc.json
+
+
+# ============ Environment & Secrets ============
+.env
+.env.*
+*.env
+secrets.json
+**/secrets.json
+ConnectionStrings.json
+
+
+# ============ Logs ============
+*.log
+logs/
+Logs/
+log/
+Log/
+
+
+# ============ OS Files ============
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+
+# ============ JetBrains Rider ============
+.idea/
+*.sln.iml
+
+
+# ============ Test Results ============
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+[Cc]overage*/
+_NCover/
+OpenCover/
+
+
+# ============ Docker ============
+.dockerignore
+docker-compose.override.yml
+
+
+# ============ Azure ============
+.azure/
+PublishProfiles/
+*.pubxml
+*.pubxml.user
+
+
+# ============ Misc ============
+*.bak
+*.tmp
+*.temp
+~$*
