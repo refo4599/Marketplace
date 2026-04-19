@@ -7,8 +7,180 @@
       "RelativeMoniker": "D:0:0:{C88305A5-6EDC-4F7F-94FE-A5DB26231980}|Marketplace.Infrastructure\\Marketplace.Infrastructure.csproj|solutionrelative:marketplace.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{C88305A5-6EDC-4F7F-94FE-A5DB26231980}|Marketplace.Infrastructure\\Marketplace.Infrastructure.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.infrastructure\\persistence\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C88305A5-6EDC-4F7F-94FE-A5DB26231980}|Marketplace.Infrastructure\\Marketplace.Infrastructure.csproj|solutionrelative:marketplace.infrastructure\\persistence\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C88305A5-6EDC-4F7F-94FE-A5DB26231980}|Marketplace.Infrastructure\\Marketplace.Infrastructure.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.infrastructure\\persistence\\repositories\\merchantpayoutrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C88305A5-6EDC-4F7F-94FE-A5DB26231980}|Marketplace.Infrastructure\\Marketplace.Infrastructure.csproj|solutionrelative:marketplace.infrastructure\\persistence\\repositories\\merchantpayoutrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C88305A5-6EDC-4F7F-94FE-A5DB26231980}|Marketplace.Infrastructure\\Marketplace.Infrastructure.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.infrastructure\\persistence\\repositories\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C88305A5-6EDC-4F7F-94FE-A5DB26231980}|Marketplace.Infrastructure\\Marketplace.Infrastructure.csproj|solutionrelative:marketplace.infrastructure\\persistence\\repositories\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C88305A5-6EDC-4F7F-94FE-A5DB26231980}|Marketplace.Infrastructure\\Marketplace.Infrastructure.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.infrastructure\\persistence\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C88305A5-6EDC-4F7F-94FE-A5DB26231980}|Marketplace.Infrastructure\\Marketplace.Infrastructure.csproj|solutionrelative:marketplace.infrastructure\\persistence\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C88305A5-6EDC-4F7F-94FE-A5DB26231980}|Marketplace.Infrastructure\\Marketplace.Infrastructure.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.infrastructure\\persistence\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C88305A5-6EDC-4F7F-94FE-A5DB26231980}|Marketplace.Infrastructure\\Marketplace.Infrastructure.csproj|solutionrelative:marketplace.infrastructure\\persistence\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C88305A5-6EDC-4F7F-94FE-A5DB26231980}|Marketplace.Infrastructure\\Marketplace.Infrastructure.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.infrastructure\\persistence\\repositories\\merchantrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C88305A5-6EDC-4F7F-94FE-A5DB26231980}|Marketplace.Infrastructure\\Marketplace.Infrastructure.csproj|solutionrelative:marketplace.infrastructure\\persistence\\repositories\\merchantrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C88305A5-6EDC-4F7F-94FE-A5DB26231980}|Marketplace.Infrastructure\\Marketplace.Infrastructure.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.infrastructure\\persistence\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C88305A5-6EDC-4F7F-94FE-A5DB26231980}|Marketplace.Infrastructure\\Marketplace.Infrastructure.csproj|solutionrelative:marketplace.infrastructure\\persistence\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C88305A5-6EDC-4F7F-94FE-A5DB26231980}|Marketplace.Infrastructure\\Marketplace.Infrastructure.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.infrastructure\\persistence\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C88305A5-6EDC-4F7F-94FE-A5DB26231980}|Marketplace.Infrastructure\\Marketplace.Infrastructure.csproj|solutionrelative:marketplace.infrastructure\\persistence\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C88305A5-6EDC-4F7F-94FE-A5DB26231980}|Marketplace.Infrastructure\\Marketplace.Infrastructure.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.infrastructure\\persistence\\configurations\\transactionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C88305A5-6EDC-4F7F-94FE-A5DB26231980}|Marketplace.Infrastructure\\Marketplace.Infrastructure.csproj|solutionrelative:marketplace.infrastructure\\persistence\\configurations\\transactionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C88305A5-6EDC-4F7F-94FE-A5DB26231980}|Marketplace.Infrastructure\\Marketplace.Infrastructure.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.infrastructure\\persistence\\configurations\\orderconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C88305A5-6EDC-4F7F-94FE-A5DB26231980}|Marketplace.Infrastructure\\Marketplace.Infrastructure.csproj|solutionrelative:marketplace.infrastructure\\persistence\\configurations\\orderconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C88305A5-6EDC-4F7F-94FE-A5DB26231980}|Marketplace.Infrastructure\\Marketplace.Infrastructure.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.infrastructure\\persistence\\configurations\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C88305A5-6EDC-4F7F-94FE-A5DB26231980}|Marketplace.Infrastructure\\Marketplace.Infrastructure.csproj|solutionrelative:marketplace.infrastructure\\persistence\\configurations\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C88305A5-6EDC-4F7F-94FE-A5DB26231980}|Marketplace.Infrastructure\\Marketplace.Infrastructure.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.infrastructure\\persistence\\configurations\\merchantconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C88305A5-6EDC-4F7F-94FE-A5DB26231980}|Marketplace.Infrastructure\\Marketplace.Infrastructure.csproj|solutionrelative:marketplace.infrastructure\\persistence\\configurations\\merchantconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C88305A5-6EDC-4F7F-94FE-A5DB26231980}|Marketplace.Infrastructure\\Marketplace.Infrastructure.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.infrastructure\\persistence\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C88305A5-6EDC-4F7F-94FE-A5DB26231980}|Marketplace.Infrastructure\\Marketplace.Infrastructure.csproj|solutionrelative:marketplace.infrastructure\\persistence\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{C88305A5-6EDC-4F7F-94FE-A5DB26231980}|Marketplace.Infrastructure\\Marketplace.Infrastructure.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C88305A5-6EDC-4F7F-94FE-A5DB26231980}|Marketplace.Infrastructure\\Marketplace.Infrastructure.csproj|solutionrelative:marketplace.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.application\\dtos\\payment\\paymentinitiateresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|solutionrelative:marketplace.application\\dtos\\payment\\paymentinitiateresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.application\\dtos\\payment\\paymentinitiaterequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|solutionrelative:marketplace.application\\dtos\\payment\\paymentinitiaterequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.application\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|solutionrelative:marketplace.application\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.application\\dtos\\auth\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|solutionrelative:marketplace.application\\dtos\\auth\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.application\\dtos\\auth\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|solutionrelative:marketplace.application\\dtos\\auth\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.application\\interfaces\\services\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|solutionrelative:marketplace.application\\interfaces\\services\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.application\\interfaces\\services\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|solutionrelative:marketplace.application\\interfaces\\services\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.application\\interfaces\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|solutionrelative:marketplace.application\\interfaces\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.application\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|solutionrelative:marketplace.application\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.application\\interfaces\\repositories\\imerchantpayoutrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|solutionrelative:marketplace.application\\interfaces\\repositories\\imerchantpayoutrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.application\\interfaces\\repositories\\itransactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|solutionrelative:marketplace.application\\interfaces\\repositories\\itransactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.application\\interfaces\\repositories\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|solutionrelative:marketplace.application\\interfaces\\repositories\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.application\\interfaces\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|solutionrelative:marketplace.application\\interfaces\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.application\\interfaces\\repositories\\imerchantrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|solutionrelative:marketplace.application\\interfaces\\repositories\\imerchantrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.application\\interfaces\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|solutionrelative:marketplace.application\\interfaces\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.application\\interfaces\\repositories\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AFE76C0-1308-401F-8263-AC49B5F85913}|Marketplace.Application\\Marketplace.Application.csproj|solutionrelative:marketplace.application\\interfaces\\repositories\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{513A02D1-8706-4282-B929-42FA3726E790}|Marketplace.Domain\\Marketplace.Domain.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.domain\\entities\\merchant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{513A02D1-8706-4282-B929-42FA3726E790}|Marketplace.Domain\\Marketplace.Domain.csproj|solutionrelative:marketplace.domain\\entities\\merchant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{513A02D1-8706-4282-B929-42FA3726E790}|Marketplace.Domain\\Marketplace.Domain.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{513A02D1-8706-4282-B929-42FA3726E790}|Marketplace.Domain\\Marketplace.Domain.csproj|solutionrelative:marketplace.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{513A02D1-8706-4282-B929-42FA3726E790}|Marketplace.Domain\\Marketplace.Domain.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.domain\\entities\\merchantpayout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{513A02D1-8706-4282-B929-42FA3726E790}|Marketplace.Domain\\Marketplace.Domain.csproj|solutionrelative:marketplace.domain\\entities\\merchantpayout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{513A02D1-8706-4282-B929-42FA3726E790}|Marketplace.Domain\\Marketplace.Domain.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.domain\\entities\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{513A02D1-8706-4282-B929-42FA3726E790}|Marketplace.Domain\\Marketplace.Domain.csproj|solutionrelative:marketplace.domain\\entities\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{513A02D1-8706-4282-B929-42FA3726E790}|Marketplace.Domain\\Marketplace.Domain.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.domain\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{513A02D1-8706-4282-B929-42FA3726E790}|Marketplace.Domain\\Marketplace.Domain.csproj|solutionrelative:marketplace.domain\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{513A02D1-8706-4282-B929-42FA3726E790}|Marketplace.Domain\\Marketplace.Domain.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{513A02D1-8706-4282-B929-42FA3726E790}|Marketplace.Domain\\Marketplace.Domain.csproj|solutionrelative:marketplace.domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{513A02D1-8706-4282-B929-42FA3726E790}|Marketplace.Domain\\Marketplace.Domain.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.domain\\entities\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{513A02D1-8706-4282-B929-42FA3726E790}|Marketplace.Domain\\Marketplace.Domain.csproj|solutionrelative:marketplace.domain\\entities\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{513A02D1-8706-4282-B929-42FA3726E790}|Marketplace.Domain\\Marketplace.Domain.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{513A02D1-8706-4282-B929-42FA3726E790}|Marketplace.Domain\\Marketplace.Domain.csproj|solutionrelative:marketplace.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{513A02D1-8706-4282-B929-42FA3726E790}|Marketplace.Domain\\Marketplace.Domain.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{513A02D1-8706-4282-B929-42FA3726E790}|Marketplace.Domain\\Marketplace.Domain.csproj|solutionrelative:marketplace.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{513A02D1-8706-4282-B929-42FA3726E790}|Marketplace.Domain\\Marketplace.Domain.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.domain\\enums\\payoutstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{513A02D1-8706-4282-B929-42FA3726E790}|Marketplace.Domain\\Marketplace.Domain.csproj|solutionrelative:marketplace.domain\\enums\\payoutstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{513A02D1-8706-4282-B929-42FA3726E790}|Marketplace.Domain\\Marketplace.Domain.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.domain\\enums\\transactionstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{513A02D1-8706-4282-B929-42FA3726E790}|Marketplace.Domain\\Marketplace.Domain.csproj|solutionrelative:marketplace.domain\\enums\\transactionstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{513A02D1-8706-4282-B929-42FA3726E790}|Marketplace.Domain\\Marketplace.Domain.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.domain\\enums\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{513A02D1-8706-4282-B929-42FA3726E790}|Marketplace.Domain\\Marketplace.Domain.csproj|solutionrelative:marketplace.domain\\enums\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{513A02D1-8706-4282-B929-42FA3726E790}|Marketplace.Domain\\Marketplace.Domain.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.domain\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{513A02D1-8706-4282-B929-42FA3726E790}|Marketplace.Domain\\Marketplace.Domain.csproj|solutionrelative:marketplace.domain\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{513A02D1-8706-4282-B929-42FA3726E790}|Marketplace.Domain\\Marketplace.Domain.csproj|e:\\\u0627\u0644\u0634\u063A\u0644\\marketplace\\marketplace.domain\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{513A02D1-8706-4282-B929-42FA3726E790}|Marketplace.Domain\\Marketplace.Domain.csproj|solutionrelative:marketplace.domain\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,7 +190,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 10,
           "Children": [
             {
               "$type": "Bookmark",
@@ -42,28 +214,587 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\Persistence\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "Marketplace.Infrastructure\\Persistence\\UnitOfWork.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\Persistence\\UnitOfWork.cs",
+              "RelativeToolTip": "Marketplace.Infrastructure\\Persistence\\UnitOfWork.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAUwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:51:26.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MerchantPayoutRepository.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\Persistence\\Repositories\\MerchantPayoutRepository.cs",
+              "RelativeDocumentMoniker": "Marketplace.Infrastructure\\Persistence\\Repositories\\MerchantPayoutRepository.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\Persistence\\Repositories\\MerchantPayoutRepository.cs",
+              "RelativeToolTip": "Marketplace.Infrastructure\\Persistence\\Repositories\\MerchantPayoutRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:50:58.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TransactionRepository.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\Persistence\\Repositories\\TransactionRepository.cs",
+              "RelativeDocumentMoniker": "Marketplace.Infrastructure\\Persistence\\Repositories\\TransactionRepository.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\Persistence\\Repositories\\TransactionRepository.cs",
+              "RelativeToolTip": "Marketplace.Infrastructure\\Persistence\\Repositories\\TransactionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:50:36.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\Persistence\\Repositories\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "Marketplace.Infrastructure\\Persistence\\Repositories\\OrderRepository.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\Persistence\\Repositories\\OrderRepository.cs",
+              "RelativeToolTip": "Marketplace.Infrastructure\\Persistence\\Repositories\\OrderRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAUwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:50:06.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\Persistence\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Marketplace.Infrastructure\\Persistence\\Repositories\\ProductRepository.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\Persistence\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "Marketplace.Infrastructure\\Persistence\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:49:42.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
               "Title": "DependencyInjection.cs",
               "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\DependencyInjection.cs",
               "RelativeDocumentMoniker": "Marketplace.Infrastructure\\DependencyInjection.cs",
               "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\DependencyInjection.cs",
               "RelativeToolTip": "Marketplace.Infrastructure\\DependencyInjection.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwA4AAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-19T15:44:37.708Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 6,
+              "Title": "MerchantRepository.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\Persistence\\Repositories\\MerchantRepository.cs",
+              "RelativeDocumentMoniker": "Marketplace.Infrastructure\\Persistence\\Repositories\\MerchantRepository.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\Persistence\\Repositories\\MerchantRepository.cs",
+              "RelativeToolTip": "Marketplace.Infrastructure\\Persistence\\Repositories\\MerchantRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:49:19.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\Persistence\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Marketplace.Infrastructure\\Persistence\\Repositories\\UserRepository.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\Persistence\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "Marketplace.Infrastructure\\Persistence\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:48:56.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\Persistence\\Repositories\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "Marketplace.Infrastructure\\Persistence\\Repositories\\GenericRepository.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\Persistence\\Repositories\\GenericRepository.cs",
+              "RelativeToolTip": "Marketplace.Infrastructure\\Persistence\\Repositories\\GenericRepository.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAA0wDoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:48:20.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TransactionConfiguration.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\Persistence\\Configurations\\TransactionConfiguration.cs",
+              "RelativeDocumentMoniker": "Marketplace.Infrastructure\\Persistence\\Configurations\\TransactionConfiguration.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\Persistence\\Configurations\\TransactionConfiguration.cs",
+              "RelativeToolTip": "Marketplace.Infrastructure\\Persistence\\Configurations\\TransactionConfiguration.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAUwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:47:52.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderConfiguration.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\Persistence\\Configurations\\OrderConfiguration.cs",
+              "RelativeDocumentMoniker": "Marketplace.Infrastructure\\Persistence\\Configurations\\OrderConfiguration.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\Persistence\\Configurations\\OrderConfiguration.cs",
+              "RelativeToolTip": "Marketplace.Infrastructure\\Persistence\\Configurations\\OrderConfiguration.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:47:27.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductConfiguration.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\Persistence\\Configurations\\ProductConfiguration.cs",
+              "RelativeDocumentMoniker": "Marketplace.Infrastructure\\Persistence\\Configurations\\ProductConfiguration.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\Persistence\\Configurations\\ProductConfiguration.cs",
+              "RelativeToolTip": "Marketplace.Infrastructure\\Persistence\\Configurations\\ProductConfiguration.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAUwCgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:45:56.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MerchantConfiguration.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\Persistence\\Configurations\\MerchantConfiguration.cs",
+              "RelativeDocumentMoniker": "Marketplace.Infrastructure\\Persistence\\Configurations\\MerchantConfiguration.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\Persistence\\Configurations\\MerchantConfiguration.cs",
+              "RelativeToolTip": "Marketplace.Infrastructure\\Persistence\\Configurations\\MerchantConfiguration.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAUwC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:45:32.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserConfiguration.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\Persistence\\Configurations\\UserConfiguration.cs",
+              "RelativeDocumentMoniker": "Marketplace.Infrastructure\\Persistence\\Configurations\\UserConfiguration.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\Persistence\\Configurations\\UserConfiguration.cs",
+              "RelativeToolTip": "Marketplace.Infrastructure\\Persistence\\Configurations\\UserConfiguration.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAUwDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:45:04.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PaymentInitiateResponseDto.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\DTOs\\Payment\\PaymentInitiateResponseDto.cs",
+              "RelativeDocumentMoniker": "Marketplace.Application\\DTOs\\Payment\\PaymentInitiateResponseDto.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\DTOs\\Payment\\PaymentInitiateResponseDto.cs",
+              "RelativeToolTip": "Marketplace.Application\\DTOs\\Payment\\PaymentInitiateResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:25:04.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PaymentInitiateRequestDto.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\DTOs\\Payment\\PaymentInitiateRequestDto.cs",
+              "RelativeDocumentMoniker": "Marketplace.Application\\DTOs\\Payment\\PaymentInitiateRequestDto.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\DTOs\\Payment\\PaymentInitiateRequestDto.cs",
+              "RelativeToolTip": "Marketplace.Application\\DTOs\\Payment\\PaymentInitiateRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:24:39.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\DTOs\\Auth\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "Marketplace.Application\\DTOs\\Auth\\AuthResponseDto.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\DTOs\\Auth\\AuthResponseDto.cs",
+              "RelativeToolTip": "Marketplace.Application\\DTOs\\Auth\\AuthResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:24:15.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoginRequestDto.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\DTOs\\Auth\\LoginRequestDto.cs",
+              "RelativeDocumentMoniker": "Marketplace.Application\\DTOs\\Auth\\LoginRequestDto.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\DTOs\\Auth\\LoginRequestDto.cs",
+              "RelativeToolTip": "Marketplace.Application\\DTOs\\Auth\\LoginRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:23:48.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RegisterRequestDto.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\DTOs\\Auth\\RegisterRequestDto.cs",
+              "RelativeDocumentMoniker": "Marketplace.Application\\DTOs\\Auth\\RegisterRequestDto.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\DTOs\\Auth\\RegisterRequestDto.cs",
+              "RelativeToolTip": "Marketplace.Application\\DTOs\\Auth\\RegisterRequestDto.cs",
+              "ViewState": "AgIAAAsAAAAA2pWoPbkdwBUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:23:22.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\Interfaces\\Services\\ITokenService.cs",
+              "RelativeDocumentMoniker": "Marketplace.Application\\Interfaces\\Services\\ITokenService.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\Interfaces\\Services\\ITokenService.cs",
+              "RelativeToolTip": "Marketplace.Application\\Interfaces\\Services\\ITokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:22:55.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\Persistence\\AppDbContext.cs",
               "RelativeDocumentMoniker": "Marketplace.Infrastructure\\Persistence\\AppDbContext.cs",
               "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Infrastructure\\Persistence\\AppDbContext.cs",
               "RelativeToolTip": "Marketplace.Infrastructure\\Persistence\\AppDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-19T15:42:52.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IPaymentService.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\Interfaces\\Services\\IPaymentService.cs",
+              "RelativeDocumentMoniker": "Marketplace.Application\\Interfaces\\Services\\IPaymentService.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\Interfaces\\Services\\IPaymentService.cs",
+              "RelativeToolTip": "Marketplace.Application\\Interfaces\\Services\\IPaymentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:22:27.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\Interfaces\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Marketplace.Application\\Interfaces\\Services\\IAuthService.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\Interfaces\\Services\\IAuthService.cs",
+              "RelativeToolTip": "Marketplace.Application\\Interfaces\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:21:37.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\Interfaces\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "Marketplace.Application\\Interfaces\\IUnitOfWork.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\Interfaces\\IUnitOfWork.cs",
+              "RelativeToolTip": "Marketplace.Application\\Interfaces\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:21:06.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IMerchantPayoutRepository.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\Interfaces\\Repositories\\IMerchantPayoutRepository.cs",
+              "RelativeDocumentMoniker": "Marketplace.Application\\Interfaces\\Repositories\\IMerchantPayoutRepository.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\Interfaces\\Repositories\\IMerchantPayoutRepository.cs",
+              "RelativeToolTip": "Marketplace.Application\\Interfaces\\Repositories\\IMerchantPayoutRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:20:14.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ITransactionRepository.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\Interfaces\\Repositories\\ITransactionRepository.cs",
+              "RelativeDocumentMoniker": "Marketplace.Application\\Interfaces\\Repositories\\ITransactionRepository.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\Interfaces\\Repositories\\ITransactionRepository.cs",
+              "RelativeToolTip": "Marketplace.Application\\Interfaces\\Repositories\\ITransactionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:19:22.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\Interfaces\\Repositories\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "Marketplace.Application\\Interfaces\\Repositories\\IOrderRepository.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\Interfaces\\Repositories\\IOrderRepository.cs",
+              "RelativeToolTip": "Marketplace.Application\\Interfaces\\Repositories\\IOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:18:53.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\Interfaces\\Repositories\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Marketplace.Application\\Interfaces\\Repositories\\IProductRepository.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\Interfaces\\Repositories\\IProductRepository.cs",
+              "RelativeToolTip": "Marketplace.Application\\Interfaces\\Repositories\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:18:21.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IMerchantRepository.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\Interfaces\\Repositories\\IMerchantRepository.cs",
+              "RelativeDocumentMoniker": "Marketplace.Application\\Interfaces\\Repositories\\IMerchantRepository.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\Interfaces\\Repositories\\IMerchantRepository.cs",
+              "RelativeToolTip": "Marketplace.Application\\Interfaces\\Repositories\\IMerchantRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:17:22.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\Interfaces\\Repositories\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Marketplace.Application\\Interfaces\\Repositories\\IUserRepository.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\Interfaces\\Repositories\\IUserRepository.cs",
+              "RelativeToolTip": "Marketplace.Application\\Interfaces\\Repositories\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:16:41.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\Interfaces\\Repositories\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "Marketplace.Application\\Interfaces\\Repositories\\IGenericRepository.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Application\\Interfaces\\Repositories\\IGenericRepository.cs",
+              "RelativeToolTip": "Marketplace.Application\\Interfaces\\Repositories\\IGenericRepository.cs",
+              "ViewState": "AgIAAAYAAAAA0BQCrRIdwAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:15:39.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "MerchantPayout.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Domain\\Entities\\MerchantPayout.cs",
+              "RelativeDocumentMoniker": "Marketplace.Domain\\Entities\\MerchantPayout.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Domain\\Entities\\MerchantPayout.cs",
+              "RelativeToolTip": "Marketplace.Domain\\Entities\\MerchantPayout.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:11:35.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Domain\\Entities\\Transaction.cs",
+              "RelativeDocumentMoniker": "Marketplace.Domain\\Entities\\Transaction.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Domain\\Entities\\Transaction.cs",
+              "RelativeToolTip": "Marketplace.Domain\\Entities\\Transaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:11:08.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Domain\\Entities\\OrderItem.cs",
+              "RelativeDocumentMoniker": "Marketplace.Domain\\Entities\\OrderItem.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Domain\\Entities\\OrderItem.cs",
+              "RelativeToolTip": "Marketplace.Domain\\Entities\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:10:34.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Order.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Domain\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "Marketplace.Domain\\Entities\\Order.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Domain\\Entities\\Order.cs",
+              "RelativeToolTip": "Marketplace.Domain\\Entities\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:10:10.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ProductImage.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Domain\\Entities\\ProductImage.cs",
+              "RelativeDocumentMoniker": "Marketplace.Domain\\Entities\\ProductImage.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Domain\\Entities\\ProductImage.cs",
+              "RelativeToolTip": "Marketplace.Domain\\Entities\\ProductImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:09:43.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Product.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Domain\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "Marketplace.Domain\\Entities\\Product.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Domain\\Entities\\Product.cs",
+              "RelativeToolTip": "Marketplace.Domain\\Entities\\Product.cs",
+              "ViewState": "AgIAAA0AAABAJ7fIFV8gwBkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:09:04.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Category.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Domain\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "Marketplace.Domain\\Entities\\Category.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Domain\\Entities\\Category.cs",
+              "RelativeToolTip": "Marketplace.Domain\\Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:08:41.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Merchant.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Domain\\Entities\\Merchant.cs",
+              "RelativeDocumentMoniker": "Marketplace.Domain\\Entities\\Merchant.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Domain\\Entities\\Merchant.cs",
+              "RelativeToolTip": "Marketplace.Domain\\Entities\\Merchant.cs",
+              "ViewState": "AgIAAA4AAABAeXLnyVIZwBcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:08:05.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Marketplace.Domain\\Entities\\User.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "Marketplace.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAgAAAAALoVA07vivwwAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:06:47.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "PayoutStatus.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Domain\\Enums\\PayoutStatus.cs",
+              "RelativeDocumentMoniker": "Marketplace.Domain\\Enums\\PayoutStatus.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Domain\\Enums\\PayoutStatus.cs",
+              "RelativeToolTip": "Marketplace.Domain\\Enums\\PayoutStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:06:11.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "TransactionStatus.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Domain\\Enums\\TransactionStatus.cs",
+              "RelativeDocumentMoniker": "Marketplace.Domain\\Enums\\TransactionStatus.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Domain\\Enums\\TransactionStatus.cs",
+              "RelativeToolTip": "Marketplace.Domain\\Enums\\TransactionStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:05:44.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "OrderStatus.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Domain\\Enums\\OrderStatus.cs",
+              "RelativeDocumentMoniker": "Marketplace.Domain\\Enums\\OrderStatus.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Domain\\Enums\\OrderStatus.cs",
+              "RelativeToolTip": "Marketplace.Domain\\Enums\\OrderStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:04:55.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Domain\\Enums\\UserRole.cs",
+              "RelativeDocumentMoniker": "Marketplace.Domain\\Enums\\UserRole.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Domain\\Enums\\UserRole.cs",
+              "RelativeToolTip": "Marketplace.Domain\\Enums\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:04:16.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Domain\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Marketplace.Domain\\Entities\\BaseEntity.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0634\u063A\u0644\\Marketplace\\Marketplace.Domain\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "Marketplace.Domain\\Entities\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:03:23.47Z",
               "EditorCaption": ""
             }
           ]

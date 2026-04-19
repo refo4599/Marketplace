@@ -11,12 +11,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="DTOs\Auth\" />
-    <Folder Include="DTOs\Payment\" />
     <Folder Include="DTOs\Order\" />
     <Folder Include="DTOs\Product\" />
-    <Folder Include="Interfaces\Services\" />
-    <Folder Include="Interfaces\Repositories\" />
     <Folder Include="Common\" />
     <Folder Include="Services\" />
   </ItemGroup>

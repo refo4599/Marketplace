@@ -1,0 +1,12 @@
+E:\الشغل\Marketplace\Marketplace.Domain\bin\Debug\net8.0\Marketplace.Domain.deps.json
+E:\الشغل\Marketplace\Marketplace.Domain\bin\Debug\net8.0\Marketplace.Domain.dll
+E:\الشغل\Marketplace\Marketplace.Domain\bin\Debug\net8.0\Marketplace.Domain.pdb
+E:\الشغل\Marketplace\Marketplace.Domain\obj\Debug\net8.0\Marketplace.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\الشغل\Marketplace\Marketplace.Domain\obj\Debug\net8.0\Marketplace.Domain.AssemblyInfoInputs.cache
+E:\الشغل\Marketplace\Marketplace.Domain\obj\Debug\net8.0\Marketplace.Domain.AssemblyInfo.cs
+E:\الشغل\Marketplace\Marketplace.Domain\obj\Debug\net8.0\Marketplace.Domain.csproj.CoreCompileInputs.cache
+E:\الشغل\Marketplace\Marketplace.Domain\obj\Debug\net8.0\Marketplace.Domain.sourcelink.json
+E:\الشغل\Marketplace\Marketplace.Domain\obj\Debug\net8.0\Marketplace.Domain.dll
+E:\الشغل\Marketplace\Marketplace.Domain\obj\Debug\net8.0\refint\Marketplace.Domain.dll
+E:\الشغل\Marketplace\Marketplace.Domain\obj\Debug\net8.0\Marketplace.Domain.pdb
+E:\الشغل\Marketplace\Marketplace.Domain\obj\Debug\net8.0\ref\Marketplace.Domain.dll
